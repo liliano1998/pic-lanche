@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faça seu Pedido - Pic Lanche</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: #fff8f0;
+            color: #333;
+        }
+
+        .topo {
+            background: linear-gradient(to right, #ff9800, #ff5722);
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .topo h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        .topo p {
+            margin: 10px 0 0;
+            font-size: 1.2em;
+            font-style: italic;
+        }
+
+        .menu {
+            background-color: #2c2c2c;
+        }
+
+        .menu ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .menu li {
+            margin: 0;
+        }
+
+        .menu a {
+            display: block;
+            padding: 15px 30px;
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .menu a:hover,
+        .menu a.ativo {
+            background-color: #ff9800;
+            color: #000;
+        }
+
+        main {
+            padding: 40px 20px;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            color: #ff5722;
+            margin-bottom: 30px;
+        }
+
+        form {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+
+        input[type="submit"] {
+            background-color: #ff9800;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #ff5722;
+        }
+
+        footer {
+            background-color: #2c2c2c;
+            color: #ccc;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <div class="topo">
+            <h1>Pic Lanche de Nova Lima</h1>
+            <p>Faça seu pedido com rapidez e sabor!</p>
+        </div>
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="menu.html">Cardápio</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="pedido.html" class="ativo">Pedido</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+        <h2>Formulário de Pedido</h2>
+        <form action="enviar_pedido.php" method="post">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone" required>
+
+            <label for="item">Item do Cardápio:</label>
+            <select id="item" name="item" required>
+                <option value="">Selecione...</option>
+                <option value="coxinha">Coxinha de frango com catupiry</option>
+                <option value="pastel">Pastel de carne</option>
+                <option value="empada">Empada de frango</option>
+                <option value="quibe">Quibe recheado</option>
+                <option value="refrigerante">Refrigerante lata</option>
+                <option value="suco">Suco natural</option>
+            </select>
+
+            <label for="quantidade">Quantidade:</label>
+            <input type="number" id="quantidade" name="quantidade" min="1" required>
+
+            <label for="observacoes">Observações:</label>
+            <textarea id="observacoes" name="observacoes" rows="4"
+                placeholder="Ex: sem cebola, entrega às 18h..."></textarea>
+
+            <input type="submit" value="Enviar Pedido">
+        </form>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        &copy; 2025 Pic Lanche de Nova Lima. Todos os direitos reservados.
+    </footer>
+</body>
+
+</html>

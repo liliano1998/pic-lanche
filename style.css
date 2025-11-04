@@ -1,0 +1,295 @@
+/* RESET BÁSICO */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff8f0;
+  color: #333;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* CONTAINER CENTRALIZADO */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* CABEÇALHO */
+header {
+  background-color: #d30000;
+  padding: 20px 0;
+  color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+  text-align: center;
+  font-size: 2.8rem;
+  letter-spacing: 2px;
+  font-weight: 700;
+  user-select: none;
+}
+
+/* NAVEGAÇÃO */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  background-color: #e67e22;
+  padding: 12px 0;
+  border-radius: 0 0 10px 10px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+nav ul li {
+  margin: 0 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 6px 15px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  background-color: #d35400;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* PRINCIPAL */
+main {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* TÍTULOS */
+h1,
+h2,
+h3 {
+  color: #d35400;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 2.4rem;
+}
+
+h3 {
+  font-size: 1.8rem;
+}
+
+/* BOTÕES */
+.btn-primary {
+  display: inline-block;
+  background-color: #d35400;
+  color: white;
+  padding: 14px 30px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #e67e22;
+}
+
+/* IMAGENS DESTACADAS */
+.hero-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  margin-bottom: 40px;
+}
+
+/* FORMULÁRIOS */
+form label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8px;
+  margin-top: 15px;
+}
+
+form input[type="text"],
+form input[type="tel"],
+form input[type="email"],
+form select,
+form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  resize: vertical;
+  transition: border-color 0.3s ease;
+}
+
+form input[type="text"]:focus,
+form input[type="tel"]:focus,
+form input[type="email"]:focus,
+form select:focus,
+form textarea:focus {
+  border-color: #d35400;
+  outline: none;
+}
+
+form button {
+  background-color: #d35400;
+  color: white;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 25px;
+  width: 100%;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #e67e22;
+}
+
+/* CARDÁPIO */
+.categoria {
+  margin-bottom: 30px;
+}
+
+.item-cardapio {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+.item-cardapio:last-child {
+  border-bottom: none;
+}
+
+.item-nome {
+  font-weight: 600;
+}
+
+.item-preco {
+  color: #d35400;
+  font-weight: 700;
+}
+
+/* SEÇÕES ESPECÍFICAS */
+.pedido-container,
+.sobre-container,
+.menu-container {
+  background-color: #f6e8dc;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin: 40px auto;
+}
+
+/* VALORES NA PÁGINA SOBRE */
+.valores {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  margin-top: 30px;
+}
+
+.valores h3 {
+  color: #d35400;
+  margin-bottom: 15px;
+  font-size: 1.6rem;
+}
+
+.valores ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  color: #444;
+  font-size: 1.1rem;
+}
+
+.valores ul li {
+  margin-bottom: 10px;
+}
+
+/* RODAPÉ */
+footer {
+  background-color: #d35400;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 60px;
+  font-weight: 600;
+  font-size: 1rem;
+  user-select: none;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+  nav ul {
+    flex-wrap: wrap;
+  }
+
+  nav ul li {
+    margin: 8px 10px;
+  }
+
+  main {
+    padding: 20px 15px;
+  }
+
+  .item-cardapio {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .item-preco {
+    margin-top: 5px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  nav ul {
+    flex-direction: column;
+    padding: 0;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+    text-align: center;
+  }
+
+  .btn-primary {
+    width: 100%;
+    padding: 16px 0;
+  }
+}
+
+
+.menu a.ativo {
+  background-color: #555;
+}

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Pic Lanche de Nova Lima</title>
+    <style>
+        body {
+            font-family: "Poppins", Arial, sans-serif;
+            background-color: #fff7e6;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #f5a623;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2em;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            display: inline-block;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            background-color: #f5a623;
+            border-radius: 5px;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #f5a623;
+            border-bottom: 2px solid #f5a623;
+            padding-bottom: 5px;
+        }
+
+        .item {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px dashed #ddd;
+        }
+
+        .item:last-child {
+            border-bottom: none;
+        }
+
+        .preco {
+            color: #333;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            .item {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Pic Lanche de Nova Lima</h1>
+        <p>Os melhores salgados da cidade!</p>
+    </header>
+
+    <nav class="menu">
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="menu.html">Cardápio</a></li>
+            <li><a href="contato.html">Contato</a></li>
+            <li><a href="pedido.html" class="ativo">Pedido</a></li>
+        </ul>
+    </nav>
+    </header>
+    <main>
+        <h2>Salgados Tradicionais</h2>
+        <div class="item"><span>Coxinha de Frango</span><span class="preco">R$ 4,00</span></div>
+        <div class="item"><span>Risole de Presunto e Queijo</span><span class="preco">R$ 4,50</span></div>
+        <div class="item"><span>Pastel de Carne</span><span class="preco">R$ 5,00</span></div>
+        <div class="item"><span>Bolinha de Queijo</span><span class="preco">R$ 4,00</span></div>
+
+        <h2>Salgados Especiais</h2>
+        <div class="item"><span>Enroladinho de Salsicha</span><span class="preco">R$ 5,50</span></div>
+        <div class="item"><span>Empada de Frango com Catupiry</span><span class="preco">R$ 6,00</span></div>
+        <div class="item"><span>Kibe Recheado com Queijo</span><span class="preco">R$ 5,50</span></div>
+
+        <h2>Bebidas</h2>
+        <div class="item"><span>Refrigerante Lata</span><span class="preco">R$ 6,00</span></div>
+        <div class="item"><span>Suco Natural</span><span class="preco">R$ 7,00</span></div>
+        <div class="item"><span>Água Mineral</span><span class="preco">R$ 3,00</span></div>
+    </main>
+
+    <footer>
+        <p>📍 Rua das Flores, 120 - Nova Lima, MG | ☎ (31) 99999-9999</p>
+        <p>&copy; 2025 Pic Lanche de Nova Lima - Todos os direitos reservados.</p>
+    </footer>
+</body>
+
+</html>

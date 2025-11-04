@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Área do Cliente - Pic Lanches</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .area-container {
+      max-width: 400px;
+      margin: 60px auto;
+      background-color: #f6e8dc;
+      padding: 30px 25px;
+      border-radius: 12px;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .area-container h2 {
+      color: #d35400;
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 2rem;
+    }
+
+    form label {
+      font-weight: 600;
+      margin-top: 15px;
+      display: block;
+      color: #333;
+    }
+
+    form input[type="text"],
+    form input[type="password"] {
+      width: 100%;
+      padding: 12px;
+      margin-top: 8px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+      transition: border-color 0.3s ease;
+    }
+
+    form input[type="text"]:focus,
+    form input[type="password"]:focus {
+      border-color: #d35400;
+      outline: none;
+    }
+
+    form button {
+      width: 100%;
+      margin-top: 25px;
+      padding: 14px 0;
+      background-color: #d35400;
+      border: none;
+      color: white;
+      font-size: 1.2rem;
+      font-weight: 700;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    form button:hover {
+      background-color: #e67e22;
+    }
+
+    .mensagem {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 1rem;
+      color: #d35400;
+    }
+
+    /* Link para cadastro ou recuperação de senha */
+    .links-area {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .links-area a {
+      color: #d35400;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    .links-area a:hover {
+      color: #e67e22;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <h1>Pic Lanches</h1>
+      <nav>
+        <nav class="menu">
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="menu.html">Cardápio</a></li>
+            <li><a href="contato.html">Contato</a></li>
+            <li><a href="pedido.html" class="ativo">Pedido</a></li>
+          </ul>
+        </nav>
+  </header>
+  </header>
+
+  <main class="container area-container">
+    <h2>Área do Cliente</h2>
+    <form action="#" method="post">
+      <label for="usuario">Usuário</label>
+      <input type="text" id="usuario" name="usuario" placeholder="Digite seu usuário" required />
+
+      <label for="senha">Senha</label>
+      <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required />
+
+      <button type="submit">Entrar</button>
+    </form>
+
+    <div class="links-area">
+      <a href="#">Esqueceu a senha?</a>
+      <a href="#">Criar nova conta</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 Pic Lanches. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+</body>
+
+</html>
